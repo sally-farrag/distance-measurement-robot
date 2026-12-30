@@ -78,9 +78,6 @@ and, when something is in the way, a full angle-by-angle table.
 * **The turn is timed, not measured.** `turnTo()` pulses the motors for a
   duration proportional to the angle. Without wheel encoders that turn will
   drift, and it should be calibrated on the real robot.
-* **Not the original submission.** This firmware is a reconstruction written
-  for this repository from the project description. The original project's
-  code is not published here.
 
 ## Layout
 
