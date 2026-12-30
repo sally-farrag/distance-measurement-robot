@@ -5,6 +5,10 @@ an HC-SR04 ultrasonic sensor mounted on a servo, sweeps that sensor across the
 front to build a simple range profile, and drives itself around obstacles by
 heading toward the direction with the most room.
 
+**What it does not handle:** obstacles below the sensor cone or beside the robot, soft
+surfaces that absorb the echo, and any turn it cannot complete on the surface it is driving
+on, because the turn is timed rather than measured.
+
 **This is firmware for physical hardware.** It compiles cleanly, but it has not
 been run on a robot.
 
